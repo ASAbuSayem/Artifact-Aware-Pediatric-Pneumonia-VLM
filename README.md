@@ -19,6 +19,8 @@ with the lung view and artifact-invariant training as the two interventions.
 
 The notebooks read public or credentialed datasets from their original sources and do not redistribute any image. Details are in [`docs/data_protection.md`](docs/data_protection.md).
 
+The artifact annotations (boxes, image flags, lung masks and the annotation guideline) for 200 Kermany images are on Zenodo: [10.5281/zenodo.25101499](https://doi.org/10.5281/zenodo.25101499).
+
 ## License
 
 Code is released under the MIT license (see `LICENSE`).
