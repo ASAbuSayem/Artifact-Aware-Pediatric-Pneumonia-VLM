@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-label="Chest radiograph, lung crop, and three model families">
+  <style>
+    text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#26324a}
+    .t{font-size:13px;text-anchor:middle}
+    .s{font-size:11px;text-anchor:middle;fill:#5c6b85}
+  </style>
+  <rect width="760" height="250" rx="14" fill="#f5f8fc"/>
+  <!-- stage 1: radiograph with artifacts -->
+  <g transform="translate(30,30)">
+    <rect width="150" height="170" rx="10" fill="#1d2433"/>
+    <ellipse cx="52" cy="92" rx="26" ry="46" fill="#8b97ad" opacity=".75"/>
+    <ellipse cx="98" cy="92" rx="26" ry="46" fill="#8b97ad" opacity=".75"/>
+    <rect x="72" y="40" width="6" height="100" rx="3" fill="#aab4c6" opacity=".6"/>
+    <text x="16" y="26" font-size="16" style="fill:#fff;font-weight:600">R</text>
+    <path d="M118 14 C130 40 132 70 120 96" stroke="#e7edf8" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <animate attributeName="opacity" values="1;1;0.25;1" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="75" y="192" class="t">Radiograph with artifacts</text>
+  </g>
+  <!-- arrow 1 -->
+  <path d="M196 115 L240 115" stroke="#5c6b85" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5c6b85"/></marker></defs>
+  <!-- stage 2: lung box -->
+  <g transform="translate(255,30)">
+    <rect width="150" height="170" rx="10" fill="#1d2433"/>
+    <ellipse cx="52" cy="92" rx="26" ry="46" fill="#8b97ad" opacity=".75"/>
+    <ellipse cx="98" cy="92" rx="26" ry="46" fill="#8b97ad" opacity=".75"/>
+    <rect x="18" y="38" width="114" height="108" rx="6" fill="none" stroke="#f2a33b" stroke-width="2.4" stroke-dasharray="460" stroke-dashoffset="460">
+      <animate attributeName="stroke-dashoffset" values="460;0;0;460" keyTimes="0;.3;.85;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="75" y="192" class="t">Lung box, outside removed</text>
+  </g>
+  <!-- arrow 2 -->
+  <path d="M421 115 L465 115" stroke="#5c6b85" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+  <!-- stage 3: model families -->
+  <g transform="translate(480,38)">
+    <rect width="250" height="44" rx="10" fill="#dfe9f7"/><text x="125" y="27" class="t">CNN</text>
+    <rect y="62" width="250" height="44" rx="10" fill="#e3f1e6"/><text x="125" y="89" class="t">Transformer</text>
+    <rect y="124" width="250" height="44" rx="10" fill="#fbe9d3"/><text x="125" y="151" class="t">Vision-language model</text>
+    <circle cx="232" cy="22" r="5" fill="#3b6fb6"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="84" r="5" fill="#3f8f5a"><animate attributeName="r" values="4;7;4" dur="2s" begin=".4s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="146" r="5" fill="#d9822b"><animate attributeName="r" values="4;7;4" dur="2s" begin=".8s" repeatCount="indefinite"/></circle>
+    <text x="125" y="192" class="s">Prediction, text and heatmap checked against artifact edits</text>
+  </g>
+</svg>

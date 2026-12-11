@@ -1,0 +1,4 @@
+set,n,lung_box_only_auroc
+test,618,0.635949752228822
+test_matched,154,0.5406476640242874
+annotated,200,0.8775

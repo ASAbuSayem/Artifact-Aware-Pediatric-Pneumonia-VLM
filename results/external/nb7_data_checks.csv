@@ -1,0 +1,19 @@
+item,value
+images_used,1200.0
+opacity,600.0
+dicom_read_errors,0.0
+lung_mask_fallback_rate,0.0025
+median_lung_area,0.2862205505371094
+photometric_MONOCHROME2,1200.0
+"threshold_('densenet121', 'full')",0.3540647497400903
+"threshold_('densenet121', 'lung')",0.23546913599862665
+"threshold_('convnext_tiny', 'full')",0.1343769508927757
+"threshold_('convnext_tiny', 'lung')",0.2968187817400223
+"threshold_('swin_tiny', 'full')",0.2533857972415953
+"threshold_('swin_tiny', 'lung')",0.5787793301939826
+"threshold_('dinov2_small', 'full')",0.1808039567858382
+"threshold_('dinov2_small', 'lung')",0.38076469569742705
+"threshold_('densenet121_ai', 'full')",0.1377855924903514
+"threshold_('densenet121_ai', 'lung')",0.2450277104285585
+"threshold_('convnext_tiny_ai', 'full')",0.0199681622439494
+"threshold_('convnext_tiny_ai', 'lung')",0.1519605429220889

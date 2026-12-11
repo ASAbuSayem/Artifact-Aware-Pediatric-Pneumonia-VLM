@@ -1,0 +1,14 @@
+item,value
+images_used,420.0
+pneumonia_any,170.0
+no_finding_only,191.0
+dicom_read_errors,0.0
+lung_mask_fallback_rate,0.03571428571428571
+median_lung_area,0.22242164611816406
+photometric_MONOCHROME1,394.0
+photometric_MONOCHROME2,26.0
+age_1-4y,201.0
+age_<1y,163.0
+age_5-9y,28.0
+age_missing,25.0
+age_>=10y,3.0

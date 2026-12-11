@@ -1,0 +1,7 @@
+item,value
+images_used,1200.0
+opacity,600.0
+dicom_read_errors,0.0
+lung_mask_fallback_rate,0.0025
+median_lung_area,0.2862205505371094
+photometric_MONOCHROME2,1200.0
